@@ -10,7 +10,9 @@ services:
         sync: false
       - key: API_HASH
         sync: false
-      - key: SESSION_STRING
+      - key: SESSION_STRING_1
+        sync: false
+      - key: SESSION_STRING_2
         sync: false
       - key: REPLY_TEXT
         value: Assalomu alaykum! Hozir bandman, tez orada javob beraman.
