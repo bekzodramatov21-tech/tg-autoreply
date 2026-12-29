@@ -65,7 +65,6 @@ async def run_account(label: str, session_string: str) -> None:
         logging.info("[%s] Avto-javob yuborildi -> user_id=%s", label, user_id)
 
     await client.start()
-    await client.get_dialogs(limit=10)
     logging.info("[%s] Userbot muvaffaqiyatli ishga tushdi!", label)
     await client.run_until_disconnected()
 
