@@ -60,7 +60,7 @@ async def run_account(label: str, session_string: str) -> None:
             return
 
         last_replied[user_id] = now
-        await event.reply(REPLY_TEXT)
+        await client.send_message(event.chat_id, REPLY_TEXT)
         logging.info("[%s] Avto-javob yuborildi -> user_id=%s", label, user_id)
 
     await client.start()
