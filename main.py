@@ -50,6 +50,7 @@ async def run_account(label: str, session_string: str) -> None:
 
     @client.on(events.NewMessage(incoming=True, func=lambda e: e.is_private))
     async def auto_reply_handler(event: events.NewMessage.Event) -> None:
+        logging.info("[%s] Kiruvchi xabar keldi -> chat_id=%s", label, event.chat_id)
         sender = await event.get_sender()
         if not sender or getattr(sender, "bot", False) or getattr(sender, "is_self", False):
             return
@@ -64,6 +65,7 @@ async def run_account(label: str, session_string: str) -> None:
         logging.info("[%s] Avto-javob yuborildi -> user_id=%s", label, user_id)
 
     await client.start()
+    await client.get_dialogs(limit=10)
     logging.info("[%s] Userbot muvaffaqiyatli ishga tushdi!", label)
     await client.run_until_disconnected()
 
