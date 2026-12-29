@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: tg-autoreply-userbot
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: API_ID
+        sync: false
+      - key: API_HASH
+        sync: false
+      - key: SESSION_STRING
+        sync: false
+      - key: REPLY_TEXT
+        value: Assalomu alaykum! Hozir bandman, tez orada javob beraman.
+      - key: COOLDOWN_MINUTES
+        value: "60"
