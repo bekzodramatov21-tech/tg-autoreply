@@ -21,7 +21,7 @@ REPLY_TEXT = os.getenv(
     "REPLY_TEXT",
     "Assalomu alaykum! Hozir bandman, tez orada javob beraman.",
 ).strip()
-COOLDOWN_SECONDS = int(os.getenv("COOLDOWN_MINUTES", "60")) * 60
+COOLDOWN_SECONDS = int(os.getenv("COOLDOWN_MINUTES", "15")) * 60
 
 
 async def health_check(_request: web.Request) -> web.Response:

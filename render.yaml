@@ -17,4 +17,4 @@ services:
       - key: REPLY_TEXT
         value: Assalomu alaykum! Hozir bandman, tez orada javob beraman.
       - key: COOLDOWN_MINUTES
-        value: "60"
+        value: "15"
